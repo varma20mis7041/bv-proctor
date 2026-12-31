@@ -1,0 +1,14 @@
+{
+  "name": "bv-proctor-backend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:migrate": "knex migrate:latest",
+    "db:rollback": "knex migrate:rollback"
+  },
+  "dependencies": {
+    "knex": "^3.3.0",
+    "pg": "^8.23.1"
+  }
+}
